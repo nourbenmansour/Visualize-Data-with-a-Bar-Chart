@@ -1,46 +1,46 @@
 # United States GDP - Bar Chart
 
-This is my D3.js bar chart of the United States GDP, quarter by quarter. I built it during my Master 2 for the freeCodeCamp project *Visualize Data with a Bar Chart*.
+**United States GDP - Bar Chart** est un projet réalisé avec D3.js qui affiche les données trimestre par trimestre. Je l'ai développé pendant mon Master 2 pour le projet freeCodeCamp *Visualize Data with a Bar Chart*.
 
-## Live demo
+## Live Demo
 
-[Open the chart in your browser](https://nourbenmansour.github.io/Visualize-Data-with-a-Bar-Chart/) and move your mouse over a bar to see its date and GDP.
+[Ouvrir la Live Demo](https://nourbenmansour.github.io/Visualize-Data-with-a-Bar-Chart/), puis passer la souris sur une bar pour voir sa date et son GDP.
 
-[![Preview of the United States GDP bar chart](preview.png)](https://nourbenmansour.github.io/Visualize-Data-with-a-Bar-Chart/)
+[![United States GDP - Bar Chart](preview.png)](https://nourbenmansour.github.io/Visualize-Data-with-a-Bar-Chart/)
 
-## What the chart does
+## Features
 
-- Each bar is one quarter
-- The X axis uses a time scale, the Y axis a linear one
-- Both axes have a title
-- The tooltip follows the mouse
-- The hovered bar changes colour
-- In a narrow window, you can scroll sideways to see the whole chart
+- Chaque bar représente un trimestre
+- L'axe X utilise un time scale et l'axe Y un linear scale
+- Les deux axes ont un titre
+- Le tooltip suit la souris
+- La bar change de couleur au hover
+- Dans une fenêtre étroite, un scroll horizontal permet de voir tout le chart
 
-## Built with
+## Tech Stack
 
 - HTML5
 - CSS3
 - JavaScript
 - [D3.js v7](https://d3js.org/)
 
-## Data
+## Dataset
 
-The figures come from the [freeCodeCamp GDP dataset](https://raw.githubusercontent.com/freeCodeCamp/ProjectReferenceData/master/GDP-data.json) and are in billions of dollars.
+Les données proviennent du [freeCodeCamp GDP dataset](https://raw.githubusercontent.com/freeCodeCamp/ProjectReferenceData/master/GDP-data.json). Les valeurs sont en milliards de dollars.
 
-## Run it locally
+## Run Locally
 
-1. Clone the repository:
+1. Cloner le repository :
 
    ```bash
    git clone https://github.com/nourbenmansour/Visualize-Data-with-a-Bar-Chart.git
    ```
 
-2. Open `index.html` in your browser. An internet connection is needed to load D3.js and the data.
+2. Ouvrir `index.html` dans le browser. Une connexion Internet est nécessaire pour charger D3.js et les données.
 
 ## Tests
 
-The freeCodeCamp test suite is included. In the live demo, open the test menu, choose D3: Bar Chart and click Run Tests.
+La freeCodeCamp Test Suite est incluse. Dans la Live Demo, ouvrir le menu des tests, choisir **D3: Bar Chart**, puis cliquer sur **Run Tests**.
 
 ## Author
 
